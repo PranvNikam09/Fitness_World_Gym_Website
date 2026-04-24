@@ -1,0 +1,32 @@
+24-04-2026 16:44:04 - INFO  - 9.2.3 - 4346 - 85.6 MB/512 MB - Admin > Start upgrade from 9.0.7
+24-04-2026 16:44:04 - INFO  - 9.2.3 - 4346 - 88.6 MB/512 MB - Admin > Array
+(
+)
+
+24-04-2026 16:44:04 - INFO  - 9.2.3 - 4346 - 88.6 MB/512 MB - Admin > Array
+(
+)
+
+24-04-2026 16:44:04 - INFO  - 9.2.3 - 4346 - 88.6 MB/512 MB - Admin > Array
+(
+)
+
+24-04-2026 16:44:04 - INFO  - 9.2.3 - 4346 - 88.6 MB/512 MB - Admin > Array
+(
+)
+
+24-04-2026 16:44:04 - INFO  - 9.2.3 - 4346 - 88.6 MB/512 MB - Admin > Array
+(
+)
+
+24-04-2026 16:44:04 - INFO  - 9.2.3 - 4346 - 88.6 MB/512 MB - Admin > Array
+(
+)
+
+24-04-2026 16:44:04 - INFO  - 9.2.3 - 4346 - 88.6 MB/512 MB - Admin > Array
+(
+    [wpgm_newsletter_logs.status] => Changed type of wpgm_newsletter_logs.status from int(11) to int
+)
+
+24-04-2026 16:44:04 - INFO  - 9.2.3 - 4346 - 88.6 MB/512 MB - Admin > Backing up options of 9.0.7
+24-04-2026 16:44:04 - INFO  - 9.2.3 - 4346 - 88.8 MB/512 MB - Admin > End

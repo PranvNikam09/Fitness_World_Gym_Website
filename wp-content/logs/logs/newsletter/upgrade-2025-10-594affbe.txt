@@ -1,0 +1,38 @@
+30-10-2025 15:57:00 - INFO  - 9.0.7 - 12.4 MB/512 MB - Admin > Start upgrade from 0.0.0
+30-10-2025 15:57:00 - INFO  - 9.0.7 - 12.6 MB/512 MB - Admin > Array
+(
+    [`wpgm_newsletter_emails`] => Created table `wpgm_newsletter_emails`
+)
+
+30-10-2025 15:57:00 - INFO  - 9.0.7 - 12.6 MB/512 MB - Admin > Array
+(
+    [`wpgm_newsletter_sent`] => Created table `wpgm_newsletter_sent`
+)
+
+30-10-2025 15:57:00 - INFO  - 9.0.7 - 12.6 MB/512 MB - Admin > Array
+(
+    [`wpgm_newsletter`] => Created table `wpgm_newsletter`
+)
+
+30-10-2025 15:57:00 - INFO  - 9.0.7 - 12.6 MB/512 MB - Admin > Array
+(
+    [`wpgm_newsletter_user_logs`] => Created table `wpgm_newsletter_user_logs`
+)
+
+30-10-2025 15:57:00 - INFO  - 9.0.7 - 12.6 MB/512 MB - Admin > Array
+(
+    [`wpgm_newsletter_user_meta`] => Created table `wpgm_newsletter_user_meta`
+)
+
+30-10-2025 15:57:00 - INFO  - 9.0.7 - 12.6 MB/512 MB - Admin > Array
+(
+    [`wpgm_newsletter_stats`] => Created table `wpgm_newsletter_stats`
+)
+
+30-10-2025 15:57:00 - INFO  - 9.0.7 - 12.6 MB/512 MB - Admin > Array
+(
+    [`wpgm_newsletter_logs`] => Created table `wpgm_newsletter_logs`
+)
+
+30-10-2025 15:57:00 - INFO  - 9.0.7 - 12.6 MB/512 MB - Admin > Backing up options of 0.0.0
+30-10-2025 15:57:00 - INFO  - 9.0.7 - 12.6 MB/512 MB - Admin > End
